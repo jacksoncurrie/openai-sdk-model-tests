@@ -1,0 +1,12 @@
+[project]
+name = "text-completion-example"
+version = "0.1.0"
+description = "Python text completion example for an OpenAI-compatible API."
+requires-python = ">=3.11"
+dependencies = [
+  "openai>=1.0.0",
+  "python-dotenv>=1.0.0",
+]
+
+[tool.uv]
+package = false

@@ -1,6 +1,6 @@
 # OpenAI SDK Model Tests
 
-Small standalone templates for testing an OpenAI-compatible API across four common request styles.
+Small standalone templates for testing an OpenAI-compatible API across common request styles, including streaming chat.
 
 Each folder is self-contained and copyable:
 
@@ -20,6 +20,8 @@ Folders:
 - [embedding-similarity-py](./embedding-similarity-py)
 - [text-chat-ts](./text-chat-ts)
 - [text-chat-py](./text-chat-py)
+- [text-chat-stream-ts](./text-chat-stream-ts)
+- [text-chat-stream-py](./text-chat-stream-py)
 - [text-completion-ts](./text-completion-ts)
 - [text-completion-py](./text-completion-py)
 - [vision-chat-ts](./vision-chat-ts)
@@ -33,7 +35,7 @@ TypeScript:
 cd text-chat-ts
 
 npm install
-npm build
+npm run build
 npm start
 ```
 
